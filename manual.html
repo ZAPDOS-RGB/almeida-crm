@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manual · Almeida · Samara &amp; Samira</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+:root{--ink:#16191a;--mute:#6b7271;--line:#e4e7e5;--soft:#eef3f0;--ac:#1f4d3a}
+*{box-sizing:border-box}
+body{margin:0;background:#f6f7f6;color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+.page{max-width:760px;margin:0 auto;padding:28px 20px 60px}
+header{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+header svg{width:40px;height:40px}
+h1{font-size:28px;margin:0;letter-spacing:-.01em}
+.sub{color:var(--mute);margin:0 0 24px}
+nav{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:28px}
+nav ol{margin:6px 0 0;padding-left:20px;columns:2;column-gap:28px}
+nav a{color:var(--ac);text-decoration:none}
+@media(max-width:560px){nav ol{columns:1}}
+section{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin-bottom:16px;break-inside:avoid}
+h2{font-size:20px;margin:0 0 10px;display:flex;gap:10px;align-items:center}
+h2 span{flex:none;width:30px;height:30px;border-radius:50%;background:var(--ac);color:#fff;display:grid;place-items:center;font-size:15px}
+h3{font-size:16px;margin:16px 0 4px}
+ol.steps{padding-left:22px;margin:8px 0}
+ol.steps li{margin:5px 0}
+.tip{background:var(--soft);border-radius:10px;padding:10px 14px;margin:12px 0 0;font-size:15px}
+.ex{border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:10px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:8px 12px;border-bottom:1px solid var(--line);text-align:left}
+th{background:#fafbfa;font-size:13px;color:var(--mute)}
+td.n,th.n{text-align:right}
+b.btn{display:inline-block;background:var(--ac);color:#fff;font-weight:600;font-size:14px;padding:1px 9px;border-radius:7px;white-space:nowrap}
+b.btn.g{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.check{list-style:none;padding:0;margin:8px 0}
+.check li{padding:6px 0 6px 32px;position:relative;border-bottom:1px dashed var(--line)}
+.check li:before{content:"";position:absolute;left:2px;top:9px;width:18px;height:18px;border:2px solid var(--ac);border-radius:5px}
+.top{position:sticky;top:0;background:#f6f7f6;padding:10px 0;display:flex;gap:8px;justify-content:flex-end}
+.top a,.top button{font:inherit;font-size:14px;border:1px solid var(--line);background:#fff;border-radius:9px;padding:6px 12px;cursor:pointer;color:var(--ink);text-decoration:none}
+@media print{.top,nav{display:none}body{background:#fff;font-size:12.5px}section{border-color:#ccc}.page{padding:0}}
+</style>
+</head>
+<body>
+<div class="page">
+<div class="top"><a href="./">← Voltar ao sistema</a><button onclick="print()">Imprimir manual</button></div>
+<header><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1f4d3a"/><path d="M32 14 47 50h-7.2l-3-7.6H27.2l-3 7.6H17zm0 11.5-3.2 9.3h6.4z" fill="#fff"/></svg><h1>Manual do sistema</h1></header>
+<p class="sub">Almeida · Samara &amp; Samira. Clientes, agenda, orçamentos, vendas e comissões, tudo num lugar só. Siga na ordem na primeira vez.</p>
+
+<nav><b>Sumário</b><ol>
+<li><a href="#acesso">Primeiro acesso</a></li><li><a href="#instalar">Colocar na tela do celular</a></li><li><a href="#telas">As telas do sistema</a></li><li><a href="#cliente">Cadastrar cliente</a></li><li><a href="#agenda">Agendar atendimento</a></li><li><a href="#avisos">Avisos no celular</a></li><li><a href="#orcamento">Criar orçamento</a></li><li><a href="#venda">Transformar em venda</a></li><li><a href="#comissao">Como a comissão é calculada</a></li><li><a href="#relatorios">Relatórios</a></li><li><a href="#pasta">Pasta do cliente</a></li><li><a href="#rotina">Rotina do dia a dia</a></li><li><a href="#duvidas">Dúvidas comuns</a></li><li><a href="#nuvem">Ligar a nuvem (para quem instala)</a></li>
+</ol></nav>
+
+<section id="acesso"><h2><span>1</span>Primeiro acesso</h2>
+<ol class="steps">
+<li>Abra o endereço do sistema no navegador (Chrome no Android, Safari no iPhone).</li>
+<li>Toque em <b class="btn g">Criar conta</b>, escreva <b>seu nome</b>, seu <b>e-mail</b> e uma <b>senha</b> de pelo menos 6 letras ou números.</li>
+<li>Se pedir, abra o e-mail que chegou e toque no link de confirmação.</li>
+<li>Volte ao sistema e toque em <b class="btn">Entrar</b>.</li>
+</ol>
+<p><b>Samara cria a conta primeiro</b>: a primeira conta vira a administradora. Depois a Samira cria a dela, e a Samara libera em <b>Ajustes › Equipe › Liberar</b>. As duas veem tudo, juntas e ao mesmo tempo.</p>
+<div class="tip">Esqueceu a senha? Peça para quem instalou o sistema trocar no painel do Supabase.</div>
+</section>
+
+<section id="instalar"><h2><span>2</span>Colocar na tela do celular</h2>
+<h3>Android (Chrome)</h3><ol class="steps"><li>Abra o sistema no Chrome.</li><li>Toque nos <b>3 pontinhos</b> ⋮ no canto de cima.</li><li>Toque em <b>Adicionar à tela inicial</b> (ou <b>Instalar app</b>).</li></ol>
+<h3>iPhone / iPad (Safari)</h3><ol class="steps"><li>Abra o sistema no Safari.</li><li>Toque em <b>Compartilhar</b> (quadrado com seta para cima).</li><li>Toque em <b>Adicionar à Tela de Início</b>.</li></ol>
+<h3>Computador</h3><p>Abra no Chrome e clique no ícone de instalar ⊕ na barra de endereço, ou só salve nos favoritos.</p>
+<div class="tip">Pronto: aparece o ícone verde com a letra <b>A</b>. Abre como um aplicativo.</div>
+</section>
+
+<section id="telas"><h2><span>3</span>As telas do sistema</h2>
+<div class="ex"><table>
+<tr><th>Tela</th><th>Para que serve</th></tr>
+<tr><td><b>Início</b></td><td>Resumo do dia: atendimentos de hoje, orçamentos aguardando, quanto vendeu e a comissão do mês.</td></tr>
+<tr><td><b>Agenda</b></td><td>Visitas, ligações e retornos marcados, separados por dia. Mostra o que está atrasado.</td></tr>
+<tr><td><b>Clientes</b></td><td>Cadastro das empresas. Dentro de cada cliente: orçamentos, vendas, atendimentos e a pasta de arquivos.</td></tr>
+<tr><td><b>Vendas</b></td><td>Todos os orçamentos gerados e todas as vendas realizadas.</td></tr>
+<tr><td><b>Relatórios</b></td><td>Mensal e anual, com impressão em PDF e planilha para o Excel.</td></tr>
+<tr><td><b>Ajustes</b></td><td>Comissão padrão, aviso antes do atendimento, equipe, cópia de segurança. No celular fica no ícone ⚙ do topo.</td></tr>
+</table></div>
+</section>
+
+<section id="cliente"><h2><span>4</span>Cadastrar cliente</h2>
+<ol class="steps">
+<li>Vá em <b>Clientes</b> e toque em <b class="btn">+ Cliente</b>.</li>
+<li>Preencha o <b>nome fantasia</b> (obrigatório). O resto é opcional, mas ajuda: razão social, CNPJ, contato, telefone/WhatsApp, e-mail, endereço e cidade.</li>
+<li>Toque em <b class="btn">Salvar</b>.</li>
+</ol>
+<p>Na ficha do cliente aparecem os botões <b class="btn g">WhatsApp</b>, <b class="btn g">Ligar</b> e <b class="btn g">E-mail</b> para falar com ele num toque.</p>
+<div class="tip">O sistema avisa se você tentar cadastrar o mesmo CNPJ duas vezes. Para achar um cliente, use a busca: nome, CNPJ, contato ou cidade.</div>
+</section>
+
+<section id="agenda"><h2><span>5</span>Agendar atendimento</h2>
+<ol class="steps">
+<li>Toque em <b class="btn g">+ Atendimento</b> (no Início, na Agenda ou dentro do cliente).</li>
+<li>Escolha o <b>cliente</b> e o <b>tipo</b>: Visita, Ligação/WhatsApp ou Retorno.</li>
+<li>Coloque o <b>dia</b> e o <b>horário</b>, e se quiser uma anotação (ex.: "levar amostras").</li>
+<li>Toque em <b class="btn">Salvar</b>. Aparece a opção <b class="btn g">Adicionar à Google Agenda</b>: toque para o compromisso ir também para a agenda do celular.</li>
+<li>Depois do atendimento, abra ele na Agenda e toque em <b class="btn">Marcar como feito</b>.</li>
+</ol>
+<div class="tip"><b>Retorno</b> serve para não esquecer de voltar a falar com o cliente, por exemplo 3 dias depois de mandar um orçamento.</div>
+</section>
+
+<section id="avisos"><h2><span>6</span>Avisos no celular</h2>
+<p>O sistema avisa de três jeitos:</p>
+<ol class="steps">
+<li><b>Dentro do sistema</b>: o Início mostra os atendimentos de hoje, os próximos 7 dias e o que está atrasado.</li>
+<li><b>Notificação no celular</b>: no Início toque em <b class="btn">Ativar avisos</b> e depois em <b>Permitir</b>. O sistema avisa antes de cada atendimento (30 minutos, ou o que escolher em Ajustes) e quando a outra pessoa agenda algo novo. Esse aviso funciona com o sistema aberto ou minimizado.</li>
+<li><b>Google Agenda</b>: o jeito mais garantido. Ao agendar, toque em <b class="btn g">Adicionar à Google Agenda</b> e salve. O Google avisa no horário mesmo com o sistema fechado.</li>
+</ol>
+<div class="tip">Em Ajustes tem o botão <b>Testar aviso</b> para ver se as notificações estão chegando.</div>
+</section>
+
+<section id="orcamento"><h2><span>7</span>Criar orçamento</h2>
+<ol class="steps">
+<li>Toque em <b class="btn">+ Orçamento</b> (no Início, em Vendas ou dentro do cliente).</li>
+<li>Escolha o <b>cliente</b>. A data e o número do orçamento já vêm preenchidos (ex.: 2026-001).</li>
+<li>Coloque os <b>itens</b>: o que é, a <b>quantidade</b> e o <b>valor unitário</b>. Toque em <b class="btn g">+ Item</b> para adicionar mais. O total soma sozinho.</li>
+<li>Em <b>Anexar orçamento</b>, escolha o PDF ou a foto do orçamento da gráfica. Ele vai automático para a <b>pasta do cliente</b>.</li>
+<li>Toque em <b class="btn">Salvar orçamento</b>. Ele fica como <b>Aguardando</b>.</li>
+</ol>
+<div class="tip">Os itens que você já digitou antes aparecem como sugestão enquanto escreve.</div>
+</section>
+
+<section id="venda"><h2><span>8</span>Transformar em venda</h2>
+<p>Quando o cliente <b>aprovar</b>:</p>
+<ol class="steps">
+<li>Abra o orçamento e toque em <b class="btn">Cliente aprovou → virar venda</b>.</li>
+<li>Os itens já vêm do orçamento. Confira e ajuste se o cliente mudou algo.</li>
+<li>Escolha a <b>forma de pagamento</b> (Pix/à vista, Cartão, Boleto ou Cheque) e o número de <b>parcelas</b>.</li>
+<li>Confira a <b>comissão (%)</b>: já vem 10%, mas pode mudar conforme a negociação.</li>
+<li>Veja o resumo da comissão logo abaixo e toque em <b class="btn">Confirmar venda</b>.</li>
+</ol>
+<p>Se o cliente <b>não quis</b>, toque em <b class="btn g">Recusado</b>. Se fechou uma venda sem orçamento, use <b class="btn g">+ Venda direta</b> em Vendas.</p>
+</section>
+
+<section id="comissao"><h2><span>9</span>Como a comissão é calculada</h2>
+<p><b>À vista (Pix, ou 1x):</b> a comissão inteira entra <b>no mês da venda</b>.</p>
+<p><b>Parcelado (cartão, boleto ou cheque):</b> a comissão entra <b>parcela por parcela</b>, começando <b>no mês seguinte</b> ao da venda.</p>
+<h3>Exemplo</h3>
+<p>Venda de <b>R$ 1.000,00</b> em <b>5x no cartão</b>, feita em <b>10 de março</b>, com comissão de 10%:</p>
+<div class="ex"><table><tr><th>Mês</th><th>Parcela do cliente</th><th class="n">Comissão</th></tr>
+<tr><td>Março</td><td>—</td><td class="n">R$ 0,00</td></tr>
+<tr><td>Abril</td><td>1/5 · R$ 200,00</td><td class="n">R$ 20,00</td></tr>
+<tr><td>Maio</td><td>2/5 · R$ 200,00</td><td class="n">R$ 20,00</td></tr>
+<tr><td>Junho</td><td>3/5 · R$ 200,00</td><td class="n">R$ 20,00</td></tr>
+<tr><td>Julho</td><td>4/5 · R$ 200,00</td><td class="n">R$ 20,00</td></tr>
+<tr><td>Agosto</td><td>5/5 · R$ 200,00</td><td class="n">R$ 20,00</td></tr>
+<tr><td><b>Total</b></td><td></td><td class="n"><b>R$ 100,00</b></td></tr></table></div>
+<div class="tip">Se num caso a 1ª parcela cair em outro mês, mude o campo <b>1ª comissão em</b> na venda. Na tela da venda aparece a tabela da comissão mês a mês.</div>
+</section>
+
+<section id="relatorios"><h2><span>10</span>Relatórios</h2>
+<h3>Mensal</h3><p>Escolha o mês com as setas ‹ ›. Mostra:</p>
+<ul><li>as <b>vendas realizadas</b> no mês, com valor e comissão;</li><li>a <b>comissão que entra no mês</b>, incluindo parcelas de vendas antigas;</li><li>o total <b>por cliente</b> e quantos orçamentos foram feitos e aprovados.</li></ul>
+<h3>Anual</h3><p>Total vendido e comissão de cada mês do ano, gráfico, melhores clientes e quanto de comissão já está garantido para o ano seguinte.</p>
+<h3>Imprimir ou mandar</h3><p><b class="btn">Imprimir / PDF</b>: no celular escolha <b>Salvar como PDF</b>. <b class="btn g">Planilha (Excel)</b>: baixa um arquivo que abre no Excel ou no Google Planilhas, bom para conferir com o que a gráfica pagou.</p>
+</section>
+
+<section id="pasta"><h2><span>11</span>Pasta do cliente</h2>
+<p>Cada cliente tem uma <b>Pasta</b> (aba dentro do cliente). Ali ficam:</p>
+<ul><li>todos os orçamentos anexados, com o número do orçamento ao lado;</li><li>qualquer outro arquivo que você adicionar em <b class="btn">+ Adicionar arquivo</b> (arte aprovada, contrato, foto do pedido…).</li></ul>
+<p>Toque no nome do arquivo para abrir. Limite de 50 MB por arquivo.</p>
+</section>
+
+<section id="rotina"><h2><span>12</span>Rotina do dia a dia</h2>
+<ul class="check">
+<li><b>De manhã</b>: abra o <b>Início</b> e veja os atendimentos do dia e o que está atrasado.</li>
+<li>Fez uma visita ou ligação? <b>Marque como feito</b> e, se precisar, agende um <b>Retorno</b>.</li>
+<li>Cliente pediu preço? Crie o <b>orçamento</b> e anexe o PDF da gráfica.</li>
+<li>Mandou orçamento? Agende um <b>Retorno</b> para 2 ou 3 dias depois.</li>
+<li>Cliente aprovou? <b>Virar venda</b> e preencher o pagamento.</li>
+<li><b>No fim do mês</b>: abra <b>Relatórios › Mensal</b>, confira a comissão e baixe a planilha.</li>
+<li><b>Uma vez por mês</b>: em Ajustes, <b>Baixar cópia</b> de segurança.</li>
+</ul>
+</section>
+
+<section id="duvidas"><h2><span>13</span>Dúvidas comuns</h2>
+<h3>Errei uma venda. Como corrijo?</h3><p>Abra a venda e toque em <b>Editar</b>. A comissão e os relatórios se ajustam sozinhos.</p>
+<h3>Posso excluir um cliente?</h3><p>Sim, em Editar › Excluir cliente. Se ele tiver orçamentos ou vendas, exclua esses antes. Isso protege os relatórios.</p>
+<h3>A Samira lançou algo e não apareceu para mim.</h3><p>Aparece sozinho em alguns segundos. Se não aparecer, feche e abra o sistema de novo e confira a internet.</p>
+<h3>Funciona sem internet?</h3><p>O sistema abre, mas para salvar e ver o que a outra lançou precisa de internet.</p>
+<h3>Os dados estão seguros?</h3><p>Só quem foi liberada em Ajustes › Equipe consegue ver. Mesmo assim, baixe a cópia de segurança uma vez por mês.</p>
+</section>
+
+<section id="nuvem"><h2><span>14</span>Ligar a nuvem (para quem instala)</h2>
+<p>Sem isso o sistema roda em <b>modo de teste</b>, com os dados só no aparelho. Para as duas usarem juntas:</p>
+<ol class="steps">
+<li>Crie uma conta grátis em <b>supabase.com</b> e um projeto novo (região São Paulo).</li>
+<li>Em <b>SQL Editor</b>, cole todo o arquivo <code>setup.sql</code> e clique em <b>Run</b>.</li>
+<li>Em <b>Project Settings › API Keys</b>, copie a <b>URL</b> do projeto e a chave <b>publishable</b>.</li>
+<li>Cole as duas no arquivo <code>config.js</code> e publique de novo.</li>
+<li>Em <b>Authentication › URL Configuration</b>, coloque o endereço do site em <b>Site URL</b>.</li>
+</ol>
+<div class="tip">Usou o modo de teste antes? Em Ajustes › <b>Baixar cópia</b> no aparelho antigo e depois <b>Restaurar cópia</b> já com a nuvem ligada. Os arquivos anexados no modo de teste precisam ser anexados de novo.</div>
+</section>
+</div>
+</body>
+</html>
