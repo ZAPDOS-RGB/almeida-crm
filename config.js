@@ -1,6 +1,6 @@
 // Banco de dados na nuvem (Supabase > Project Settings > API Keys).
-// Deixe vazio para usar o modo de teste (dados salvos só neste aparelho).
+// A chave "publishable" é pública por natureza: quem protege os dados são as regras do setup.sql.
 window.CRM = {
-  supabaseUrl: "",
-  supabaseKey: "",
+  supabaseUrl: "https://fxnmujaequecmweszhes.supabase.co",
+  supabaseKey: "sb_publishable_2HIDFc2reRSxxonb6jhl1g_mDv-cGzs",
 };
